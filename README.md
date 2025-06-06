@@ -25,7 +25,7 @@ A Discord bot to manage Pokemon card trades between players. Built with Python, 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/poketrade-discord-bot.git
+git clone https://github.com/ch1coon/poketrade-discord-bot.git
 cd poketrade-discord-bot
 ```
 Create and activate a virtual environment;
